@@ -1,0 +1,28 @@
+<!-- /public/assets/promptnest_logo.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="64" viewBox="0 0 600 160" role="img" aria-label="PromptNest logo">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff8c00"></stop>
+      <stop offset="1" stop-color="#ffb06b"></stop>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur"></feGaussianBlur>
+      <feMerge>
+        <feMergeNode in="blur"></feMergeNode>
+        <feMergeNode in="SourceGraphic"></feMergeNode>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- circular nest icon -->
+  <g transform="translate(40,28)" filter="url(#glow)">
+    <circle cx="40" cy="24" r="32" fill="#071018" stroke="url(#g1)" stroke-width="4"></circle>
+    <path d="M20 36C30 30 50 28 60 18" stroke="#00f0ff" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.85"></path>
+    <circle cx="40" cy="24" r="10" fill="#00f0ff"></circle>
+  </g>
+
+  <!-- wordmark -->
+  <text x="120" y="70" font-family="Space Grotesk, Inter, Arial" font-size="48" font-weight="700" fill="white" style="letter-spacing:1px">
+    <tspan fill="url(#g1)">Prompt</tspan><tspan fill="#ffffff" opacity="0.95">Nest</tspan>
+  </text>
+</svg>
